@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "popost-hos-marketplace",
+  "owner": {
+    "name": "Hosni Del"
+  },
+  "metadata": {
+    "description": "Marketplace for the Popost social-content creation plugin."
+  },
+  "plugins": [
+    {
+      "name": "popost",
+      "source": "./",
+      "description": "Remake social videos and image carousels from reference links, with editable projects.",
+      "version": "4.6.28"
+    }
+  ]
+}
